@@ -13,7 +13,7 @@
   <a href="#user-content-experience-certifications"><img src="https://img.shields.io/badge/Credentials-0F172A?style=for-the-badge" alt="Credentials"/></a>
   <a href="#user-content-github-analytics"><img src="https://img.shields.io/badge/Live_Stats-0F172A?style=for-the-badge" alt="Live Stats"/></a>
   <a href="#user-content-connect"><img src="https://img.shields.io/badge/Connect-0891B2?style=for-the-badge" alt="Connect"/></a>
-  <a href="https://raw.githack.com/yashbohat/yashbohat/main/index.html"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F_%2F_%F0%9F%8C%99_Web_Mode-10B981?style=for-the-badge" alt="Interactive Day/Night Web Mode"/></a>
+  <a href="https://yashbohat.github.io/yashbohat/"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F_%2F_%F0%9F%8C%99_Web_Mode-10B981?style=for-the-badge" alt="Interactive Day/Night Web Mode"/></a>
 </p>
 
 <!-- Browser-Frame Hero Banner (Auto-switches with GitHub Day / Night Mode) -->
@@ -32,7 +32,7 @@
 
 <!-- Primary Action Bar -->
 <p>
-  <a href="https://raw.githack.com/yashbohat/yashbohat/main/index.html"><img src="https://img.shields.io/badge/Interactive_Web_Page-%E2%98%80%EF%B8%8F_Day_%2F_%F0%9F%8C%99_Night_Toggle-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Profile Web Page"/></a>
+  <a href="https://yashbohat.github.io/yashbohat/"><img src="https://img.shields.io/badge/Interactive_Web_Page-%E2%98%80%EF%B8%8F_Day_%2F_%F0%9F%8C%99_Night_Toggle-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Profile Web Page"/></a>
   <a href="https://novasyndicate-studios.vercel.app/"><img src="https://img.shields.io/badge/NovaSyndicate_Studios-Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="NovaSyndicate Studios"/></a>
   <a href="https://mentorind.com/"><img src="https://img.shields.io/badge/MentorIND-Live_EdTech-059669?style=for-the-badge&logo=rocket&logoColor=white" alt="MentorIND"/></a>
   <a href="https://www.linkedin.com/in/yash-bohat321"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -40,7 +40,7 @@
 </p>
 
 <sub>
-  <strong>Theme Sync:</strong> This README adapts automatically between <strong>Day</strong> and <strong>Night</strong> modes with your GitHub theme. Click <a href="https://raw.githack.com/yashbohat/yashbohat/main/index.html"><strong>Interactive Web Page</strong></a> for the live clickable <strong>Day / Night Toggle Button</strong>.
+  <strong>Theme Sync:</strong> This README adapts automatically between <strong>Day</strong> and <strong>Night</strong> modes with your GitHub theme. Click <a href="https://yashbohat.github.io/yashbohat/"><strong>Interactive Web Page</strong></a> for the live clickable <strong>Day / Night Toggle Button</strong>.
 </sub>
 
 <!-- 4-Card Bento KPI Strip -->

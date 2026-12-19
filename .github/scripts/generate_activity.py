@@ -39,46 +39,66 @@ MONO = "'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Mona
 
 
 def fetch_contributions(username: str, token: str):
-    if not token:
-        # Fallback sample if run locally without token
-        return [{"date": f"D-{i}", "count": (i * 3) % 7} for i in range(30)], 113
+    # 1. Public contributions JSON API (matches GitHub profile contributions exactly)
+    try:
+        req = urllib.request.Request(
+            f"https://github-contributions-api.jogruber.de/v4/{username}?y=last",
+            headers={"User-Agent": "yashbohat-profile-telemetry"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        contribs = data.get("contributions", [])
+        if contribs:
+            days = [{"date": d["date"], "count": int(d["count"])} for d in contribs[-30:]]
+            year_total = int(data.get("total", {}).get("lastYear", sum(int(d["count"]) for d in contribs)))
+            return days, year_total
+    except Exception as e:
+        print("Public contributions API fallback triggered:", e)
 
-    query = """
-    query($login: String!) {
-      user(login: $login) {
-        contributionsCollection {
-          contributionCalendar {
-            totalContributions
-            weeks {
-              contributionDays {
-                date
-                contributionCount
+    # 2. GitHub GraphQL fallback if token has access
+    if token:
+        try:
+            query = """
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks {
+                      contributionDays {
+                        date
+                        contributionCount
+                      }
+                    }
+                  }
+                }
               }
             }
-          }
-        }
-      }
-    }
-    """
-    payload = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
-    req = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=payload,
-        headers={
-            "Authorization": f"bearer {token}",
-            "Content-Type": "application/json",
-            "User-Agent": "yashbohat-profile-telemetry",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+            """
+            payload = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
+            req = urllib.request.Request(
+                "https://api.github.com/graphql",
+                data=payload,
+                headers={
+                    "Authorization": f"bearer {token}",
+                    "Content-Type": "application/json",
+                    "User-Agent": "yashbohat-profile-telemetry",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+            days = [
+                {"date": day["date"], "count": int(day["contributionCount"])}
+                for week in cal["weeks"]
+                for day in week["contributionDays"]
+            ]
+            return days[-30:], int(cal["totalContributions"])
+        except Exception as e:
+            print("GraphQL fallback triggered:", e)
 
-    cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-    days = []
-    for week in cal["weeks"]:
-        for day in week["contributionDays"]:
-            days.append({"date": day["date"], "count": int(day["contributionCount"])})
-    return days[-30:], int(cal["totalContributions"])
+    # 3. Safe fallback so workflow never crashes
+    return [{"date": f"D-{i}", "count": 0} for i in range(30)], 0
 
 
 def build_smooth_path(points):
