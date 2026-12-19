@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="100%" role="img" aria-label="Section Divider (light theme)">
+  <defs>
+    <linearGradient id="div-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#CBD5E1" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#0891B2" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#CBD5E1" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="1200" height="2" fill="url(#div-light)"/>
+  <polygon points="600,5 607,12 600,19 593,12" fill="#0891B2"/>
+</svg>
