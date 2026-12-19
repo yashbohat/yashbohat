@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 28" width="186" height="28" role="img" aria-label="Open Interactive Web Mode (dark theme)">
+  <defs>
+    <linearGradient id="navGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="184" height="26" rx="6" fill="#0B192C" stroke="url(#navGrad-dark)" stroke-width="1.5"/>
+  <rect x="8" y="7" width="24" height="14" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="14" r="4.5" fill="#22D3EE"/>
+  <text x="40" y="18" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.7" fill="#F8FAFC">WEB MODE</text>
+  <rect x="122" y="5" width="54" height="18" rx="4" fill="url(#navGrad-dark)"/>
+  <text x="149" y="17.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="800" fill="#060D17">OPEN ↗</text>
+</svg>

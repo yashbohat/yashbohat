@@ -13,7 +13,7 @@
   <a href="#user-content-experience-certifications"><img src="https://img.shields.io/badge/Credentials-0F172A?style=for-the-badge" alt="Credentials"/></a>
   <a href="#user-content-github-analytics"><img src="https://img.shields.io/badge/Live_Stats-0F172A?style=for-the-badge" alt="Live Stats"/></a>
   <a href="#user-content-connect"><img src="https://img.shields.io/badge/Connect-0891B2?style=for-the-badge" alt="Connect"/></a>
-  <a href="https://yashbohat.github.io/yashbohat/"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F_%2F_%F0%9F%8C%99_Web_Mode-10B981?style=for-the-badge" alt="Interactive Day/Night Web Mode"/></a>
+  <a href="https://yashbohat.github.io/yashbohat/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-web-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/nav-web-light.svg"/><img height="28" src="assets/nav-web-dark.svg" alt="Open Interactive Web Mode"/></picture></a>
 </p>
 
 <!-- Browser-Frame Hero Banner (Auto-switches with GitHub Day / Night Mode) -->
@@ -30,9 +30,19 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Python+Full+Stack+Developer+%C2%B7+Django+REST+%2B+React;Founder+%40+NovaSyndicate+Studios+(4-Dev+Team);Building+Production+SaaS%2C+EdTech+%26+GenAI+Systems;Exploring+Godot+4+Game+Dev+%26+Blender+3D+VFX" alt="Developer Typing Headline"/>
 </picture>
 
-<!-- Primary Action Bar -->
+<!-- Primary Premium Web Mode CTA Button -->
 <p>
-  <a href="https://yashbohat.github.io/yashbohat/"><img src="https://img.shields.io/badge/Interactive_Web_Page-%E2%98%80%EF%B8%8F_Day_%2F_%F0%9F%8C%99_Night_Toggle-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Profile Web Page"/></a>
+  <a href="https://yashbohat.github.io/yashbohat/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/web-cta-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="assets/web-cta-light.svg"/>
+      <img width="540" src="assets/web-cta-dark.svg" alt="Launch Interactive Web Profile with Day/Night Toggle"/>
+    </picture>
+  </a>
+</p>
+
+<!-- Quick Action Bar -->
+<p>
   <a href="https://novasyndicate-studios.vercel.app/"><img src="https://img.shields.io/badge/NovaSyndicate_Studios-Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="NovaSyndicate Studios"/></a>
   <a href="https://mentorind.com/"><img src="https://img.shields.io/badge/MentorIND-Live_EdTech-059669?style=for-the-badge&logo=rocket&logoColor=white" alt="MentorIND"/></a>
   <a href="https://www.linkedin.com/in/yash-bohat321"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -40,7 +50,7 @@
 </p>
 
 <sub>
-  <strong>Theme Sync:</strong> This README adapts automatically between <strong>Day</strong> and <strong>Night</strong> modes with your GitHub theme. Click <a href="https://yashbohat.github.io/yashbohat/"><strong>Interactive Web Page</strong></a> for the live clickable <strong>Day / Night Toggle Button</strong>.
+  <strong>Theme Sync:</strong> This README auto-adapts between <strong>Day</strong> and <strong>Night</strong> modes with your GitHub theme. Click <strong>Launch Interactive Web Profile</strong> above for the live clickable <strong>Day / Night Toggle Button</strong>.
 </sub>
 
 <!-- 4-Card Bento KPI Strip -->
