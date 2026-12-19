@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" role="img" aria-label="Profile Footer Wave (dark theme)">
+  <defs>
+    <linearGradient id="waveGrad1-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="110" fill="transparent"/>
+  <path d="M0,44 C220,10 420,76 640,42 C860,8 1040,68 1200,34 L1200,110 L0,110 Z" fill="url(#waveGrad1-dark)"/>
+  <path d="M0,62 C260,92 480,32 740,66 C940,92 1080,46 1200,60 L1200,110 L0,110 Z" fill="url(#waveGrad2-dark)"/>
+  <text x="600" y="92" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#060D17">YASH BOHAT · PYTHON FULL STACK DEVELOPER · NOVASYNDICATE STUDIOS</text>
+</svg>

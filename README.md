@@ -7,13 +7,13 @@
 
 <!-- Top Web Navigation Bar -->
 <p>
-  <a href="#about"><img src="https://img.shields.io/badge/About-0F172A?style=for-the-badge" alt="About"/></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-0F172A?style=for-the-badge" alt="Tech Stack"/></a>
-  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-0F172A?style=for-the-badge" alt="Projects"/></a>
-  <a href="#experience-certifications"><img src="https://img.shields.io/badge/Credentials-0F172A?style=for-the-badge" alt="Credentials"/></a>
-  <a href="#github-analytics"><img src="https://img.shields.io/badge/Live_Stats-0F172A?style=for-the-badge" alt="Live Stats"/></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/Connect-0891B2?style=for-the-badge" alt="Connect"/></a>
-  <a href="https://yashbohat.github.io/yashbohat/"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F_%2F_%F0%9F%8C%99_Web_Mode-10B981?style=for-the-badge" alt="Interactive Day/Night Web Mode"/></a>
+  <a href="#user-content-about"><img src="https://img.shields.io/badge/About-0F172A?style=for-the-badge" alt="About"/></a>
+  <a href="#user-content-tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-0F172A?style=for-the-badge" alt="Tech Stack"/></a>
+  <a href="#user-content-featured-projects"><img src="https://img.shields.io/badge/Projects-0F172A?style=for-the-badge" alt="Projects"/></a>
+  <a href="#user-content-experience-certifications"><img src="https://img.shields.io/badge/Credentials-0F172A?style=for-the-badge" alt="Credentials"/></a>
+  <a href="#user-content-github-analytics"><img src="https://img.shields.io/badge/Live_Stats-0F172A?style=for-the-badge" alt="Live Stats"/></a>
+  <a href="#user-content-connect"><img src="https://img.shields.io/badge/Connect-0891B2?style=for-the-badge" alt="Connect"/></a>
+  <a href="https://raw.githack.com/yashbohat/yashbohat/main/index.html"><img src="https://img.shields.io/badge/%E2%98%80%EF%B8%8F_%2F_%F0%9F%8C%99_Web_Mode-10B981?style=for-the-badge" alt="Interactive Day/Night Web Mode"/></a>
 </p>
 
 <!-- Browser-Frame Hero Banner (Auto-switches with GitHub Day / Night Mode) -->
@@ -23,8 +23,6 @@
   <img src="assets/hero-dark.svg" width="100%" alt="Yash Bohat — Python Full Stack Developer Hero"/>
 </picture>
 
-<br/><br/>
-
 <!-- Dynamic Dual-Theme Typing Headline -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Python+Full+Stack+Developer+%C2%B7+Django+REST+%2B+React;Founder+%40+NovaSyndicate+Studios+(4-Dev+Team);Building+Production+SaaS%2C+EdTech+%26+GenAI+Systems;Exploring+Godot+4+Game+Dev+%26+Blender+3D+VFX"/>
@@ -32,21 +30,18 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Python+Full+Stack+Developer+%C2%B7+Django+REST+%2B+React;Founder+%40+NovaSyndicate+Studios+(4-Dev+Team);Building+Production+SaaS%2C+EdTech+%26+GenAI+Systems;Exploring+Godot+4+Game+Dev+%26+Blender+3D+VFX" alt="Developer Typing Headline"/>
 </picture>
 
-<br/>
-
 <!-- Primary Action Bar -->
 <p>
-  <a href="https://yashbohat.github.io/yashbohat/"><img src="https://img.shields.io/badge/Interactive_Profile_Page-%E2%98%80%EF%B8%8F_Day_%2F_%F0%9F%8C%99_Night_Toggle-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Profile Web Page"/></a>
-  <a href="https://novasyndicate-studios.vercel.app/"><img src="https://img.shields.io/badge/NovaSyndicate_Studios-Live_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="NovaSyndicate Studios"/></a>
-  <a href="https://mentorind.com/"><img src="https://img.shields.io/badge/MentorIND-Production_EdTech-059669?style=for-the-badge&logo=rocket&logoColor=white" alt="MentorIND"/></a>
+  <a href="https://raw.githack.com/yashbohat/yashbohat/main/index.html"><img src="https://img.shields.io/badge/Interactive_Web_Page-%E2%98%80%EF%B8%8F_Day_%2F_%F0%9F%8C%99_Night_Toggle-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive Profile Web Page"/></a>
+  <a href="https://novasyndicate-studios.vercel.app/"><img src="https://img.shields.io/badge/NovaSyndicate_Studios-Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="NovaSyndicate Studios"/></a>
+  <a href="https://mentorind.com/"><img src="https://img.shields.io/badge/MentorIND-Live_EdTech-059669?style=for-the-badge&logo=rocket&logoColor=white" alt="MentorIND"/></a>
   <a href="https://www.linkedin.com/in/yash-bohat321"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=yashbohat&label=VIEWS&color=1E293B&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 <sub>
-  <strong>Theme Tip:</strong> This GitHub README automatically adapts between <strong>Day</strong> and <strong>Night</strong> modes with your GitHub appearance settings. Want a live clickable <strong>Day / Night Toggle Button</strong>? Open the <a href="https://yashbohat.github.io/yashbohat/">Interactive Web Page Mode</a>.
+  <strong>Theme Sync:</strong> This README adapts automatically between <strong>Day</strong> and <strong>Night</strong> modes with your GitHub theme. Click <a href="https://raw.githack.com/yashbohat/yashbohat/main/index.html"><strong>Interactive Web Page</strong></a> for the live clickable <strong>Day / Night Toggle Button</strong>.
 </sub>
-
-<br/><br/>
 
 <!-- 4-Card Bento KPI Strip -->
 <picture>
@@ -55,13 +50,7 @@
   <img src="assets/kpi-dark.svg" width="100%" alt="Key Developer Metrics"/>
 </picture>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=yashbohat&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views"/>
-
 </div>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
@@ -78,22 +67,19 @@
 
 <table width="100%">
   <tr>
-    <td width="54%" valign="top">
+    <td width="52%" valign="top">
       <h3>Engineering High-Trust Systems &amp; Creative Web Worlds</h3>
       <p>
-        I'm <strong>Yash Bohat</strong>, a Python Full Stack Developer and Creative Technologist based in <strong>Ahilyanagar, India</strong>. After graduating with a <strong>B.Sc. in Computer Science (7.15 CGPA, 2026 Batch)</strong>, I am currently pursuing my <strong>M.Sc. in Computer Science</strong> while leading a 4-member engineering team at <strong>NovaSyndicate Studios</strong>.
-      </p>
-      <p>
-        I enjoy owning the complete product lifecycle — from relational schema modeling and secure REST APIs in <strong>Django / Spring Boot</strong> to responsive, interactive UIs in <strong>React + Vite</strong>.
+        I'm <strong>Yash Bohat</strong>, a Python Full Stack Developer &amp; Creative Technologist from <strong>Ahilyanagar, India</strong>. After completing my <strong>B.Sc. CS (7.15 CGPA)</strong>, I'm pursuing my <strong>M.Sc. in Computer Science</strong> while leading a 4-developer team at <strong>NovaSyndicate Studios</strong>.
       </p>
       <ul>
-        <li><strong>Production Focus:</strong> Python, Django REST Framework, React.js &amp; PostgreSQL</li>
-        <li><strong>AI &amp; Analytics:</strong> Oracle OCI Generative AI, Gemini API, Power BI &amp; Tableau</li>
-        <li><strong>Beyond Web:</strong> Android (Kotlin / Jetpack Compose), Godot 4 (GDScript) &amp; Blender 3D/VFX</li>
+        <li><strong>Core Stack:</strong> Python, Django REST Framework, React.js + Vite &amp; PostgreSQL</li>
+        <li><strong>AI &amp; BI:</strong> Oracle OCI Generative AI, Gemini API, Power BI &amp; Tableau</li>
+        <li><strong>Creative Craft:</strong> Kotlin (Jetpack Compose), Godot 4 (GDScript) &amp; Blender 3D/VFX</li>
       </ul>
-      <blockquote><em>Good software isn't just about writing code — it's about solving the right problems with craft.</em></blockquote>
+      <blockquote><em>Good software isn't just about writing code — it's about solving real problems with craft.</em></blockquote>
     </td>
-    <td width="46%" valign="middle" align="center">
+    <td width="48%" valign="top" align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"/>
         <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg"/>
@@ -102,8 +88,6 @@
     </td>
   </tr>
 </table>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
@@ -130,39 +114,39 @@
       <td valign="top">
         <p><strong>React.js · Vite · TypeScript · JavaScript · Tailwind CSS · HTML5 · CSS3</strong></p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,ts,js,tailwind,html,css&theme=dark"/>
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vite,ts,js,tailwind,html,css&theme=light"/>
-          <img src="https://skillicons.dev/icons?i=react,vite,ts,js,tailwind,html,css&theme=dark" alt="Frontend Stack"/>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvite%2Cts%2Cjs%2Ctailwind%2Chtml%2Ccss&perline=7&theme=dark"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cvite%2Cts%2Cjs%2Ctailwind%2Chtml%2Ccss&perline=7&theme=light"/>
+          <img src="https://skillicons.dev/icons?i=react%2Cvite%2Cts%2Cjs%2Ctailwind%2Chtml%2Ccss&perline=7&theme=dark" alt="Frontend Stack"/>
         </picture>
       </td>
       <td valign="top">
-        <p><strong>Python · Django · Spring Boot · Java · PostgreSQL · MySQL</strong></p>
+        <p><strong>Python · Django · Java 17 · Spring Boot · PostgreSQL · MySQL</strong></p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,django,java,spring,postgres,mysql&theme=dark"/>
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,django,java,spring,postgres,mysql&theme=light"/>
-          <img src="https://skillicons.dev/icons?i=python,django,java,spring,postgres,mysql&theme=dark" alt="Backend Stack"/>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cjava%2Cspring%2Cpostgres%2Cmysql&perline=6&theme=dark"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cjava%2Cspring%2Cpostgres%2Cmysql&perline=6&theme=light"/>
+          <img src="https://skillicons.dev/icons?i=python%2Cdjango%2Cjava%2Cspring%2Cpostgres%2Cmysql&perline=6&theme=dark" alt="Backend Stack"/>
         </picture>
       </td>
     </tr>
     <tr>
       <th align="left">AI, Mobile, 3D &amp; Game Craft</th>
-      <th align="left">DevOps, Workflow &amp; BI</th>
+      <th align="left">DevOps, Workflow &amp; Tooling</th>
     </tr>
     <tr>
       <td valign="top">
-        <p><strong>Kotlin · Android Studio · Godot 4 · Blender (bpy) · Generative AI</strong></p>
+        <p><strong>Kotlin · Android Studio · Godot 4 · Blender (bpy)</strong></p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,androidstudio,godot,blender&theme=dark"/>
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin,androidstudio,godot,blender&theme=light"/>
-          <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,godot,blender&theme=dark" alt="Mobile, Game & 3D Stack"/>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Cgodot%2Cblender&perline=4&theme=dark"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Cgodot%2Cblender&perline=4&theme=light"/>
+          <img src="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Cgodot%2Cblender&perline=4&theme=dark" alt="Mobile, Game & 3D Stack"/>
         </picture>
       </td>
       <td valign="top">
         <p><strong>Git · GitHub · VS Code · Postman · Vercel · Linux</strong></p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,linux&theme=dark"/>
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,linux&theme=light"/>
-          <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,linux&theme=dark" alt="Workflow & Tools"/>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cpostman%2Cvercel%2Clinux&perline=6&theme=dark"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cpostman%2Cvercel%2Clinux&perline=6&theme=light"/>
+          <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cpostman%2Cvercel%2Clinux&perline=6&theme=dark" alt="Workflow & Tools"/>
         </picture>
       </td>
     </tr>
@@ -170,17 +154,18 @@
 </table>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=flat-square&logo=django&logoColor=white" alt="DRF"/>
-  <img src="https://img.shields.io/badge/OCI_Generative_AI-F80000?style=flat-square&logo=oracle&logoColor=white" alt="OCI GenAI"/>
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
-  <img src="https://img.shields.io/badge/MSG91_OTP_API-0891B2?style=flat-square" alt="MSG91"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=0F172A" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/>
-  <img src="https://img.shields.io/badge/OptiX_GPU_%26_bpy-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender OptiX"/>
+  <p>
+    <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=flat-square&logo=django&logoColor=white" alt="DRF"/>
+    <img src="https://img.shields.io/badge/OCI_Generative_AI-F80000?style=flat-square&logo=oracle&logoColor=white" alt="OCI GenAI"/>
+    <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+    <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+    <br/>
+    <img src="https://img.shields.io/badge/MSG91_OTP_API-0891B2?style=flat-square" alt="MSG91"/>
+    <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=0F172A" alt="Power BI"/>
+    <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/>
+    <img src="https://img.shields.io/badge/OptiX_GPU_%26_bpy-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender OptiX"/>
+  </p>
 </div>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
@@ -204,7 +189,7 @@
       <p><code>Python</code> <code>Django</code> <code>DRF</code> <code>React</code> <code>Vite</code> <code>PostgreSQL</code> <code>MSG91</code></p>
       <p>
         <a href="https://mentorind.com/"><img src="https://img.shields.io/badge/Live_Site-mentorind.com-059669?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MentorIND Live"/></a>
-        <a href="https://github.com/ganeshadballe-edu/Mentorind-Platform"><img src="https://img.shields.io/badge/Source-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="MentorIND Repo"/></a>
+        <a href="https://github.com/ganeshadballe-edu/Mentorind-Platform"><img src="https://img.shields.io/badge/GitHub-Source-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="MentorIND Repo"/></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -245,39 +230,37 @@
   <table width="100%">
     <tr>
       <td width="50%" valign="top">
-        <strong>05 · NovaSyndicate Studios Platform</strong> (<code>Live</code>)<br/>
+        <strong>05 · NovaSyndicate Studios Platform</strong> &nbsp;<code>Live</code><br/>
         Custom-coded editorial studio headquarters with dual dark/light themes, <code>Ctrl+K</code> command palette, and INR/USD project scope estimator.<br/>
         <a href="https://novasyndicate-studios.vercel.app/">Visit novasyndicate-studios.vercel.app</a>
       </td>
       <td width="50%" valign="top">
-        <strong>06 · Sales Inventory Management System</strong> (<code>Full-Stack</code>)<br/>
+        <strong>06 · Sales Inventory Management System</strong> &nbsp;<code>SaaS</code><br/>
         Synchronized sales transaction and stock ledger platform built with Python, Django, React.js, Vite, and MySQL.
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <strong>07 · ALEX – AI Android Voice Assistant</strong> (<code>AI &amp; Mobile</code>)<br/>
+        <strong>07 · ALEX – AI Android Voice Assistant</strong> &nbsp;<code>AI &amp; Mobile</code><br/>
         Voice-first Android personal assistant concept built around Kotlin, natural voice capture, and Generative AI intent execution.
       </td>
       <td width="50%" valign="top">
-        <strong>08 · ASLI – Know What You Eat</strong> (<code>AI &amp; Mobile</code>)<br/>
+        <strong>08 · ASLI – Know What You Eat</strong> &nbsp;<code>AI &amp; Mobile</code><br/>
         Food transparency and barcode-scanning mobile concept decoding packaged food ingredients for consumer health literacy.
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <strong>09 · PROJECT: THE FREQUENCY</strong> (<code>Godot 4.x</code>)<br/>
+        <strong>09 · PROJECT: THE FREQUENCY</strong> &nbsp;<code>Godot 4.x</code><br/>
         Atmospheric multi-chapter mystery &amp; supernatural narrative adventure game built with GDScript under NovaSyndicate Studios.
       </td>
       <td width="50%" valign="top">
-        <strong>10 · Blender 3D &amp; VFX Lab</strong> (<code>Blender 5.1 · bpy</code>)<br/>
+        <strong>10 · Blender 3D &amp; VFX Lab</strong> &nbsp;<code>Blender 5.1 · bpy</code><br/>
         Procedural VFX, explosion/blast physics simulations, OptiX GPU rendering, and Python (<code>bpy</code>) pipeline automation.
       </td>
     </tr>
   </table>
 </details>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
@@ -337,8 +320,6 @@
   </ul>
 </details>
 
-<br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"/>
@@ -354,37 +335,34 @@
 
 <div align="center">
 
-<!-- Stats & Top Languages (Dual Theme) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yashbohat&show_icons=true&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&icon_color=34D399&border_radius=12&rank_icon=github"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=yashbohat&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0891B2&text_color=334155&icon_color=059669&border_radius=12&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashbohat&show_icons=true&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&icon_color=34D399&border_radius=12&rank_icon=github" alt="GitHub Statistics"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yashbohat&layout=compact&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&border_radius=12"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yashbohat&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0891B2&text_color=334155&border_radius=12"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashbohat&layout=compact&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&border_radius=12" alt="Top Languages"/>
-</picture>
-
-<br/><br/>
+<!-- Stats & Top Languages (Height-Balanced Dual Theme) -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yashbohat&show_icons=true&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&icon_color=34D399&border_radius=12&rank_icon=github"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=yashbohat&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0891B2&text_color=334155&icon_color=059669&border_radius=12&rank_icon=github"/>
+    <img width="55%" src="https://github-readme-stats.vercel.app/api?username=yashbohat&show_icons=true&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&icon_color=34D399&border_radius=12&rank_icon=github" alt="GitHub Statistics"/>
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yashbohat&layout=compact&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&border_radius=12"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yashbohat&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0891B2&text_color=334155&border_radius=12"/>
+    <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashbohat&layout=compact&hide_border=true&bg_color=0B1524&title_color=22D3EE&text_color=CBD5E1&border_radius=12" alt="Top Languages"/>
+  </picture>
+</p>
 
 <!-- Contribution Streak (Dual Theme) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yashbohat&hide_border=true&background=0B1524&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border_radius=12"/>
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=yashbohat&hide_border=true&background=FFFFFF&ring=0891B2&fire=059669&currStreakLabel=0891B2&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&border_radius=12"/>
-  <img width="72%" src="https://streak-stats.demolab.com/?user=yashbohat&hide_border=true&background=0B1524&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border_radius=12" alt="GitHub Contribution Streak"/>
+  <img width="68%" src="https://streak-stats.demolab.com/?user=yashbohat&hide_border=true&background=0B1524&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border_radius=12" alt="GitHub Contribution Streak"/>
 </picture>
 
-<br/><br/>
-
-<!-- Activity Graph (Dual Theme) -->
+<!-- Self-Hosted Contribution Activity Pulse (Auto-generated via GitHub Actions) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=yashbohat&bg_color=0B1524&color=22D3EE&line=34D399&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity%20Pulse"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=yashbohat&bg_color=FFFFFF&color=0891B2&line=059669&point=0F172A&area=true&hide_border=true&custom_title=Contribution%20Activity%20Pulse"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yashbohat&bg_color=0B1524&color=22D3EE&line=34D399&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity%20Pulse" alt="Contribution Activity Graph"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yashbohat/yashbohat/output/activity-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashbohat/yashbohat/output/activity-light.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/yashbohat/yashbohat/output/activity-dark.svg" alt="Contribution Activity Pulse"/>
 </picture>
-
-<br/><br/>
 
 <!-- Contribution Snake (Auto-generated via .github/workflows/snake.yml) -->
 <picture>
@@ -394,8 +372,6 @@
 </picture>
 
 </div>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"/>
@@ -415,23 +391,19 @@
 <p>Open to <strong>Python Full-Stack</strong>, <strong>Backend Engineering</strong>, and <strong>Creative Web</strong> roles &amp; collaborations.</p>
 
 <p>
-  <a href="mailto:yashbohat321@gmail.com"><img src="https://img.shields.io/badge/Email-yashbohat321%40gmail.com-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/yash-bohat321"><img src="https://img.shields.io/badge/LinkedIn-in%2Fyash--bohat321-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://wa.me/919322342957"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-  <a href="https://instagram.com/novasyndicatestudios"><img src="https://img.shields.io/badge/Instagram-%40novasyndicatestudios-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://t.me/NovaSyndicateBot"><img src="https://img.shields.io/badge/Telegram-Studio_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:yashbohat321@gmail.com"><img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/yash-bohat321"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://wa.me/919322342957"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <a href="https://instagram.com/novasyndicatestudios"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://t.me/NovaSyndicateBot"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
-
-<br/>
 
 <sub><strong>Stay curious. Keep shipping. Never stop building.</strong> · Made with craft by <strong>Yash Bohat</strong></sub>
 
-<br/><br/>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:060D17,50:0891B2,100:10B981&height=115&section=footer"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0891B2,100:10B981&height=115&section=footer"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060D17,50:0891B2,100:10B981&height=115&section=footer" width="100%" alt="Footer Wave"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"/>
+  <img src="assets/footer-dark.svg" width="100%" alt="Footer Wave"/>
 </picture>
 
 </div>

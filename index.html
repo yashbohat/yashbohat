@@ -786,7 +786,13 @@
         </div>
       </div>
       <div class="card stats-card" style="margin-top:16px;">
-        <img id="activityCardImg" alt="GitHub Contribution Activity Graph" />
+        <img id="streakCardImg" alt="GitHub Contribution Streak" style="max-width:560px;" />
+      </div>
+      <div class="card stats-card" style="margin-top:16px;">
+        <img id="activityCardImg" alt="GitHub Contribution Activity Pulse" />
+      </div>
+      <div class="card stats-card" style="margin-top:16px;">
+        <img id="snakeCardImg" alt="GitHub Contribution Snake" />
       </div>
     </section>
 
@@ -844,18 +850,26 @@
     </div>
   </footer>
 
+  <!-- Project Case Study Modal -->
+  <div id="projectModal" role="dialog" aria-modal="true" style="display:none;position:fixed;inset:0;z-index:100;background:rgba(2,6,23,0.72);backdrop-filter:blur(6px);padding:20px;align-items:center;justify-content:center;">
+    <div class="card" style="max-width:600px;width:100%;padding:26px;position:relative;">
+      <button id="closeModal" type="button" aria-label="Close modal" style="position:absolute;top:16px;right:16px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);width:32px;height:32px;border-radius:8px;cursor:pointer;font-weight:700;">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
   <script>
     const PROJECTS = [
-      { title: 'MentorIND', sub: 'Full-Stack EdTech & Mentorship Platform', cat: 'Full-Stack Web', status: 'Live in Production', desc: 'Unifies mentor discovery, admissions, courses, referral rewards, wallet ledgers, and MSG91 OTP authentication.', stack: ['Python', 'Django', 'DRF', 'React.js', 'Vite', 'PostgreSQL', 'MSG91'], live: 'https://mentorind.com/', repo: 'https://github.com/ganeshadballe-edu/Mentorind-Platform' },
-      { title: 'Ventoryx', sub: '3D Inventory SaaS & POS Control Room', cat: 'Full-Stack Web', status: 'Live App', desc: 'Operational retail control room pairing an interactive 3D warehouse twin with live SKU telemetry and digital POS receipts.', stack: ['3D Twin UI', 'POS & Stock', 'Role Auth', 'Telemetry'], live: 'https://ventoryx-sales-inventory-vhyp.arcada.app/login' },
-      { title: 'Sai Supermart', sub: 'Full-Stack Online Grocery Storefront', cat: 'Full-Stack Web', status: 'Completed Build', desc: 'Mobile-first online supermarket engineered with Python, Django, and PostgreSQL featuring persistent cart, wishlist, and COD tracking.', stack: ['Python', 'Django', 'PostgreSQL', 'HTML5', 'CSS3', 'JS'], repo: 'https://github.com/yashbohat/sai-supermart' },
-      { title: 'RoyalStay Hotel System', sub: 'Enterprise Hospitality Booking Portal', cat: 'Full-Stack Web', status: 'Completed Build', desc: 'Hospitality portal built with Java 17, Spring Boot 3, Spring Security, Thymeleaf, and JPA with automated PDF booking receipts.', stack: ['Java 17', 'Spring Boot 3', 'Spring Security', 'Thymeleaf', 'JPA'], repo: 'https://github.com/yashbohat/Hotel_Management_System' },
-      { title: 'NovaSyndicate Studios', sub: 'Digital Engineering Agency Platform', cat: 'Full-Stack Web', status: 'Live in Production', desc: 'Custom-coded editorial studio platform with dual dark/light themes, Ctrl+K command palette, and INR/USD scope estimator.', stack: ['HTML5', 'CSS3', 'JavaScript', 'UI/UX', 'Vercel'], live: 'https://novasyndicate-studios.vercel.app/' },
-      { title: 'Sales Inventory System', sub: 'Full-Stack Sales & Stock Tracking', cat: 'Full-Stack Web', status: 'Full-Stack Build', desc: 'Synchronized sales transaction and inventory ledger management powered by Django, React + Vite, and MySQL.', stack: ['Python', 'Django', 'React.js', 'Vite', 'MySQL'] },
-      { title: 'ALEX – AI Voice Assistant', sub: 'AI-Powered Android Voice Concept', cat: 'AI & Mobile', status: 'Concept / R&D', desc: 'Hands-free Android personal voice assistant concept built around Kotlin, voice capture, and Generative AI reasoning.', stack: ['Android', 'Kotlin', 'Generative AI', 'Voice UX'] },
-      { title: 'ASLI – Know What You Eat', sub: 'Food Ingredient & Barcode Scanner', cat: 'AI & Mobile', status: 'Concept / R&D', desc: 'Consumer food transparency app concept decoding packaged food barcodes into plain-language nutritional breakdowns.', stack: ['Mobile App', 'Barcode Scan', 'Food Data', 'UI/UX'] },
-      { title: 'PROJECT: THE FREQUENCY', sub: 'Story-Driven Mystery Adventure Game', cat: 'Game & 3D', status: 'In Development', desc: 'Multi-chapter narrative mystery & supernatural adventure game engineered in Godot 4.x with GDScript.', stack: ['Godot 4.x', 'GDScript', 'Narrative Design'] },
-      { title: 'Blender 3D & VFX Lab', sub: '3D Rendering, Simulations & VFX', cat: 'Game & 3D', status: 'Creative Showcase', desc: 'Explosion physics simulations, procedural shaders, OptiX GPU rendering, and Python (bpy) pipeline automation.', stack: ['Blender 5.1', 'Python (bpy)', 'OptiX GPU', 'VFX'] }
+      { title: 'MentorIND', sub: 'Full-Stack EdTech & Mentorship Platform', cat: 'Full-Stack Web', status: 'Live in Production', desc: 'Unifies mentor discovery, admissions, courses, referral rewards, wallet ledgers, and MSG91 OTP authentication.', arch: 'Django REST Framework powers modular REST endpoints over PostgreSQL with MSG91 OTP verification, paired with a React.js + Vite SPA frontend.', stack: ['Python', 'Django', 'DRF', 'React.js', 'Vite', 'PostgreSQL', 'MSG91'], live: 'https://mentorind.com/', repo: 'https://github.com/ganeshadballe-edu/Mentorind-Platform' },
+      { title: 'Ventoryx', sub: '3D Inventory SaaS & POS Control Room', cat: 'Full-Stack Web', status: 'Live App', desc: 'Operational retail control room pairing an interactive 3D warehouse twin with live SKU telemetry and digital POS receipts.', arch: 'Combines multi-role authentication, real-time SKU ledger modeling, automated reorder thresholds, and digital POS receipt generation.', stack: ['3D Twin UI', 'POS & Stock', 'Role Auth', 'Telemetry'], live: 'https://ventoryx-sales-inventory-vhyp.arcada.app/login' },
+      { title: 'Sai Supermart', sub: 'Full-Stack Online Grocery Storefront', cat: 'Full-Stack Web', status: 'Completed Build', desc: 'Mobile-first online supermarket engineered with Python, Django, and PostgreSQL featuring persistent cart, wishlist, and COD tracking.', arch: 'Dynamic Django storefront backed by normalized PostgreSQL product, cart, wishlist, and cash-on-delivery order models.', stack: ['Python', 'Django', 'PostgreSQL', 'HTML5', 'CSS3', 'JS'], repo: 'https://github.com/yashbohat/sai-supermart' },
+      { title: 'RoyalStay Hotel System', sub: 'Enterprise Hospitality Booking Portal', cat: 'Full-Stack Web', status: 'Completed Build', desc: 'Hospitality portal built with Java 17, Spring Boot 3, Spring Security, Thymeleaf, and JPA with automated PDF booking receipts.', arch: 'Spring Boot 3 MVC & JPA data layer protected by Spring Security, with dynamic Thymeleaf views and PDF receipt export.', stack: ['Java 17', 'Spring Boot 3', 'Spring Security', 'Thymeleaf', 'JPA'], repo: 'https://github.com/yashbohat/Hotel_Management_System' },
+      { title: 'NovaSyndicate Studios', sub: 'Digital Engineering Agency Platform', cat: 'Full-Stack Web', status: 'Live in Production', desc: 'Custom-coded editorial studio platform with dual dark/light themes, Ctrl+K command palette, and INR/USD scope estimator.', arch: 'Hand-crafted semantic frontend with modular multi-page architecture, custom design tokens, and Vercel edge delivery.', stack: ['HTML5', 'CSS3', 'JavaScript', 'UI/UX', 'Vercel'], live: 'https://novasyndicate-studios.vercel.app/' },
+      { title: 'Sales Inventory System', sub: 'Full-Stack Sales & Stock Tracking', cat: 'Full-Stack Web', status: 'Full-Stack Build', desc: 'Synchronized sales transaction and inventory ledger management powered by Django, React + Vite, and MySQL.', arch: 'Python/Django backend integrated with MySQL relational database and a responsive React.js + Vite dashboard.', stack: ['Python', 'Django', 'React.js', 'Vite', 'MySQL'] },
+      { title: 'ALEX – AI Voice Assistant', sub: 'AI-Powered Android Voice Concept', cat: 'AI & Mobile', status: 'Concept / R&D', desc: 'Hands-free Android personal voice assistant concept built around Kotlin, voice capture, and Generative AI reasoning.', arch: 'Android application architecture focused on voice capture, AI intent understanding, and smart assistant actions.', stack: ['Android', 'Kotlin', 'Generative AI', 'Voice UX'] },
+      { title: 'ASLI – Know What You Eat', sub: 'Food Ingredient & Barcode Scanner', cat: 'AI & Mobile', status: 'Concept / R&D', desc: 'Consumer food transparency app concept decoding packaged food barcodes into plain-language nutritional breakdowns.', arch: 'Mobile barcode-scanning flow paired with structured ingredient lookup and consumer-friendly nutritional breakdowns.', stack: ['Mobile App', 'Barcode Scan', 'Food Data', 'UI/UX'] },
+      { title: 'PROJECT: THE FREQUENCY', sub: 'Story-Driven Mystery Adventure Game', cat: 'Game & 3D', status: 'In Development', desc: 'Multi-chapter narrative mystery & supernatural adventure game engineered in Godot 4.x with GDScript.', arch: 'Developed in Godot 4.x using GDScript with modular chapter state management and dialogue/progression systems.', stack: ['Godot 4.x', 'GDScript', 'Narrative Design'] },
+      { title: 'Blender 3D & VFX Lab', sub: '3D Rendering, Simulations & VFX', cat: 'Game & 3D', status: 'Creative Showcase', desc: 'Explosion physics simulations, procedural shaders, OptiX GPU rendering, and Python (bpy) pipeline automation.', arch: 'Blender 5.1.0 pipeline powered by Python (bpy) scripting, OptiX GPU acceleration, and procedural shader/particle setups.', stack: ['Blender 5.1', 'Python (bpy)', 'OptiX GPU', 'VFX'] }
     ];
 
     const root = document.documentElement;
@@ -870,10 +884,13 @@
       const title = isDark ? '22D3EE' : '0891B2';
       const text = isDark ? 'CBD5E1' : '334155';
       const icon = isDark ? '34D399' : '059669';
-      const point = isDark ? 'F8FAFC' : '0F172A';
+      const side = isDark ? '94A3B8' : '475569';
+      const num = isDark ? 'F8FAFC' : '0F172A';
       document.getElementById('statCardImg').src = `https://github-readme-stats.vercel.app/api?username=yashbohat&show_icons=true&hide_border=true&bg_color=${bg}&title_color=${title}&text_color=${text}&icon_color=${icon}&border_radius=12&rank_icon=github`;
       document.getElementById('langsCardImg').src = `https://github-readme-stats.vercel.app/api/top-langs/?username=yashbohat&layout=compact&hide_border=true&bg_color=${bg}&title_color=${title}&text_color=${text}&border_radius=12`;
-      document.getElementById('activityCardImg').src = `https://github-readme-activity-graph.vercel.app/graph?username=yashbohat&bg_color=${bg}&color=${title}&line=${icon}&point=${point}&area=true&hide_border=true&custom_title=Contribution%20Activity%20Pulse`;
+      document.getElementById('streakCardImg').src = `https://streak-stats.demolab.com/?user=yashbohat&hide_border=true&background=${bg}&ring=${title}&fire=${icon}&currStreakLabel=${title}&sideLabels=${side}&currStreakNum=${num}&sideNums=${num}&dates=64748B&border_radius=12`;
+      document.getElementById('activityCardImg').src = `https://raw.githubusercontent.com/yashbohat/yashbohat/output/activity-${isDark ? 'dark' : 'light'}.svg`;
+      document.getElementById('snakeCardImg').src = `https://raw.githubusercontent.com/yashbohat/yashbohat/output/github-contribution-grid-snake${isDark ? '-dark' : ''}.svg`;
     }
 
     function setTheme(mode) {
@@ -926,11 +943,39 @@
     }
     typeTick();
 
-    // Render & Filter Projects
+    // Render & Filter Projects + Architecture Modal
     const grid = document.getElementById('projectsGrid');
+    const modal = document.getElementById('projectModal');
+    const modalBody = document.getElementById('modalBody');
+    let currentList = PROJECTS;
+
+    function openProjectModal(idx) {
+      const p = currentList[idx];
+      if (!p) return;
+      modalBody.innerHTML = `
+        <span class="badge ${p.status.includes('Live') ? 'badge-green' : ''} mono" style="margin-bottom:10px;">${p.status}</span>
+        <h3 class="display" style="font-size:24px;margin-bottom:4px;">${p.title}</h3>
+        <div class="project-sub" style="margin-bottom:14px;">${p.sub}</div>
+        <p style="font-size:14.5px;color:var(--text-muted);margin-bottom:14px;">${p.desc}</p>
+        <div style="padding:14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--border);margin-bottom:16px;">
+          <div class="mono" style="font-size:11px;font-weight:700;color:var(--accent);margin-bottom:6px;">ARCHITECTURE</div>
+          <p style="font-size:13.5px;color:var(--text);">${p.arch}</p>
+        </div>
+        <div class="tags" style="margin-bottom:16px;">${p.stack.map(s => `<span class="tag mono">${s}</span>`).join('')}</div>
+        <div class="project-links">
+          ${p.live ? `<a class="btn btn-primary" href="${p.live}" target="_blank" rel="noreferrer">Open Live App ↗</a>` : ''}
+          ${p.repo ? `<a class="btn" href="${p.repo}" target="_blank" rel="noreferrer">View GitHub Source ↗</a>` : ''}
+        </div>
+      `;
+      modal.style.display = 'flex';
+    }
+
+    document.getElementById('closeModal').addEventListener('click', () => { modal.style.display = 'none'; });
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+
     function renderProjects(filter = 'all') {
-      const list = filter === 'all' ? PROJECTS : PROJECTS.filter(p => p.cat === filter);
-      grid.innerHTML = list.map(p => `
+      currentList = filter === 'all' ? PROJECTS : PROJECTS.filter(p => p.cat === filter);
+      grid.innerHTML = currentList.map((p, idx) => `
         <article class="card project-card">
           <div>
             <div class="project-top">
@@ -947,12 +992,14 @@
               ${p.stack.map(s => `<span class="tag mono">${s}</span>`).join('')}
             </div>
             <div class="project-links">
+              <button type="button" data-idx="${idx}" class="arch-btn" style="border:none;background:none;padding:0;font-size:12.5px;font-weight:600;color:var(--accent-2);cursor:pointer;">Architecture Details →</button>
               ${p.live ? `<a href="${p.live}" target="_blank" rel="noreferrer">Live Demo ↗</a>` : ''}
               ${p.repo ? `<a href="${p.repo}" target="_blank" rel="noreferrer">GitHub Source ↗</a>` : ''}
             </div>
           </div>
         </article>
       `).join('');
+      grid.querySelectorAll('.arch-btn').forEach(b => b.addEventListener('click', () => openProjectModal(Number(b.dataset.idx))));
     }
     renderProjects('all');
 
