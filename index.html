@@ -216,6 +216,161 @@
       filter: brightness(1.08);
     }
 
+    /* Premium Gradient-Bordered CTA Buttons */
+    .btn-premium {
+      position: relative;
+      background: linear-gradient(var(--surface), var(--surface)) padding-box,
+                  linear-gradient(135deg, var(--accent), var(--accent-2)) border-box;
+      border: 1.5px solid transparent;
+      box-shadow: 0 6px 20px -10px rgba(34, 211, 238, 0.35);
+    }
+
+    .btn-premium:hover {
+      box-shadow: 0 10px 26px -8px rgba(34, 211, 238, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .btn-mentor {
+      background: linear-gradient(var(--surface), var(--surface)) padding-box,
+                  linear-gradient(135deg, var(--accent-2), var(--accent)) border-box;
+      border: 1.5px solid transparent;
+      box-shadow: 0 6px 20px -10px rgba(52, 211, 153, 0.35);
+    }
+
+    .btn-mentor:hover {
+      box-shadow: 0 10px 26px -8px rgba(52, 211, 153, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .btn-chip {
+      display: inline-grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      font-size: 10px;
+      font-weight: 800;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .btn-mentor .btn-chip {
+      background: var(--accent-2-soft);
+      color: var(--accent-2);
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      z-index: 80;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: width 0.08s linear;
+    }
+
+    .nav-links a.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .cmd-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .cmd-trigger:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    /* Toast & Back to Top */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--surface);
+      border: 1px solid var(--accent);
+      color: var(--text);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 120;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .back-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-top:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .cmd-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .cmd-item:hover {
+      background: var(--accent-soft);
+      border-color: var(--border);
+    }
+
     /* Hero */
     .hero {
       padding: 56px 0 36px;
@@ -574,6 +729,8 @@
   </style>
 </head>
 <body>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
   <!-- Sticky Top Web Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
@@ -592,6 +749,10 @@
       </nav>
 
       <div class="nav-actions">
+        <button id="cmdOpenBtn" class="cmd-trigger mono" type="button" title="Quick Command Palette (Ctrl+K)">
+          <span>⌘K</span>
+          <span style="opacity:0.75">Menu</span>
+        </button>
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle Day and Night mode" title="Switch Day / Night theme (Shortcut: T)">
           <span id="themeIcon">🌙</span>
           <span id="themeLabel">Night</span>
@@ -625,10 +786,16 @@
           </p>
 
           <div class="cta-row">
-            <a href="#projects" class="btn btn-primary">Explore Projects</a>
-            <a href="https://novasyndicate-studios.vercel.app/" target="_blank" rel="noreferrer" class="btn">NovaSyndicate Studios</a>
-            <a href="https://mentorind.com/" target="_blank" rel="noreferrer" class="btn">MentorIND Live</a>
-            <a href="https://www.linkedin.com/in/yash-bohat321" target="_blank" rel="noreferrer" class="btn">LinkedIn</a>
+            <a href="#projects" class="btn btn-primary">Explore Projects ↓</a>
+            <a href="https://novasyndicate-studios.vercel.app/" target="_blank" rel="noreferrer" class="btn btn-premium">
+              <span class="btn-chip mono">NS</span>
+              <span>NovaSyndicate Studios ↗</span>
+            </a>
+            <a href="https://mentorind.com/" target="_blank" rel="noreferrer" class="btn btn-mentor">
+              <span class="btn-chip mono">MI</span>
+              <span>MentorIND Live ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/yash-bohat321" target="_blank" rel="noreferrer" class="btn">LinkedIn ↗</a>
           </div>
         </div>
 
@@ -834,10 +1001,11 @@
         </p>
         <div class="cta-row" style="justify-content:center;">
           <a class="btn btn-primary" href="mailto:yashbohat321@gmail.com">yashbohat321@gmail.com</a>
-          <a class="btn" href="https://www.linkedin.com/in/yash-bohat321" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="btn" href="https://wa.me/919322342957" target="_blank" rel="noreferrer">WhatsApp</a>
-          <a class="btn" href="https://instagram.com/novasyndicatestudios" target="_blank" rel="noreferrer">Instagram</a>
-          <a class="btn" href="https://t.me/NovaSyndicateBot" target="_blank" rel="noreferrer">Telegram Bot</a>
+          <button id="copyEmailBtn" class="btn btn-premium" type="button">Copy Email</button>
+          <a class="btn" href="https://www.linkedin.com/in/yash-bohat321" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a class="btn" href="https://wa.me/919322342957" target="_blank" rel="noreferrer">WhatsApp ↗</a>
+          <a class="btn" href="https://instagram.com/novasyndicatestudios" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a class="btn" href="https://t.me/NovaSyndicateBot" target="_blank" rel="noreferrer">Telegram Bot ↗</a>
         </div>
       </div>
     </section>
@@ -849,6 +1017,21 @@
       <p class="mono" style="font-size:12px;margin-top:6px;">Press <strong>T</strong> anytime to toggle Day / Night mode · <a href="https://github.com/yashbohat/yashbohat" style="color:var(--accent);text-decoration:none;">View Profile Repository</a></p>
     </div>
   </footer>
+
+  <!-- Command Palette Modal (Ctrl+K) -->
+  <div id="cmdModal" role="dialog" aria-modal="true" style="display:none;position:fixed;inset:0;z-index:110;background:rgba(2,6,23,0.72);backdrop-filter:blur(6px);padding:20px;align-items:flex-start;justify-content:center;padding-top:10vh;">
+    <div class="card" style="max-width:520px;width:100%;padding:16px;">
+      <div style="display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border);padding-bottom:10px;margin-bottom:10px;">
+        <span class="mono" style="color:var(--accent);font-weight:700;">⌘K</span>
+        <input id="cmdSearch" type="text" placeholder="Type a command, section, or link..." style="width:100%;border:none;outline:none;background:transparent;color:var(--text);font-size:14px;font-family:inherit;" />
+        <button id="cmdClose" type="button" class="mono" style="border:1px solid var(--border);background:var(--surface-2);color:var(--text-muted);padding:3px 8px;border-radius:6px;font-size:11px;cursor:pointer;">ESC</button>
+      </div>
+      <div id="cmdList" style="display:grid;gap:4px;max-height:320px;overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+  <button id="backTop" class="back-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
   <!-- Project Case Study Modal -->
   <div id="projectModal" role="dialog" aria-modal="true" style="display:none;position:fixed;inset:0;z-index:100;background:rgba(2,6,23,0.72);backdrop-filter:blur(6px);padding:20px;align-items:center;justify-content:center;">
@@ -1009,6 +1192,99 @@
         btn.classList.add('active');
         renderProjects(btn.dataset.filter);
       });
+    });
+
+    // Toast helper & Copy Email
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+    }
+
+    function copyEmail() {
+      const email = 'yashbohat321@gmail.com';
+      if (navigator.clipboard) navigator.clipboard.writeText(email).catch(() => {});
+      showToast('Copied ' + email);
+    }
+    document.getElementById('copyEmailBtn').addEventListener('click', copyEmail);
+
+    // Scroll Progress, Active Nav & Back to Top
+    const scrollProgress = document.getElementById('scrollProgress');
+    const backTop = document.getElementById('backTop');
+    const navAnchors = Array.from(document.querySelectorAll('.nav-links a'));
+    const sections = navAnchors.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+    function onScroll() {
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+      scrollProgress.style.width = pct + '%';
+      backTop.classList.toggle('show', window.scrollY > 420);
+
+      let activeId = '';
+      for (const sec of sections) {
+        if (sec.getBoundingClientRect().top <= 140) activeId = '#' + sec.id;
+      }
+      navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === activeId));
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Command Palette (Ctrl+K)
+    const cmdModal = document.getElementById('cmdModal');
+    const cmdSearch = document.getElementById('cmdSearch');
+    const cmdList = document.getElementById('cmdList');
+    const COMMANDS = [
+      { label: 'Toggle Day / Night Theme', hint: 'Shortcut: T', run: () => setTheme(root.classList.contains('dark') ? 'light' : 'dark') },
+      { label: 'Open NovaSyndicate Studios', hint: 'External', run: () => window.open('https://novasyndicate-studios.vercel.app/', '_blank') },
+      { label: 'Open MentorIND Live', hint: 'External', run: () => window.open('https://mentorind.com/', '_blank') },
+      { label: 'Copy Email (yashbohat321@gmail.com)', hint: 'Clipboard', run: copyEmail },
+      { label: 'Jump to About', hint: '#about', run: () => document.getElementById('about').scrollIntoView({ behavior: 'smooth' }) },
+      { label: 'Jump to Tech Stack', hint: '#stack', run: () => document.getElementById('stack').scrollIntoView({ behavior: 'smooth' }) },
+      { label: 'Jump to Projects', hint: '#projects', run: () => document.getElementById('projects').scrollIntoView({ behavior: 'smooth' }) },
+      { label: 'Jump to Live GitHub Stats', hint: '#analytics', run: () => document.getElementById('analytics').scrollIntoView({ behavior: 'smooth' }) },
+      { label: 'Jump to Credentials', hint: '#credentials', run: () => document.getElementById('credentials').scrollIntoView({ behavior: 'smooth' }) },
+      { label: 'Jump to Connect', hint: '#connect', run: () => document.getElementById('connect').scrollIntoView({ behavior: 'smooth' }) },
+      { label: 'Open GitHub Profile', hint: '@yashbohat', run: () => window.open('https://github.com/yashbohat', '_blank') },
+      { label: 'Open LinkedIn', hint: 'in/yash-bohat321', run: () => window.open('https://www.linkedin.com/in/yash-bohat321', '_blank') }
+    ];
+
+    function renderCommands(q = '') {
+      const term = q.trim().toLowerCase();
+      const filtered = COMMANDS.filter(c => c.label.toLowerCase().includes(term) || c.hint.toLowerCase().includes(term));
+      cmdList.innerHTML = filtered.map((c, i) => `
+        <button type="button" class="cmd-item" data-cmd="${i}">
+          <span>${c.label}</span>
+          <span class="mono" style="font-size:11px;color:var(--text-muted)">${c.hint}</span>
+        </button>
+      `).join('') || '<div class="mono" style="padding:12px;font-size:12px;color:var(--text-muted)">No matching commands</div>';
+      cmdList.querySelectorAll('.cmd-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = filtered[Number(btn.dataset.cmd)];
+          closeCmd();
+          if (item) item.run();
+        });
+      });
+    }
+
+    function openCmd() {
+      cmdModal.style.display = 'flex';
+      cmdSearch.value = '';
+      renderCommands('');
+      setTimeout(() => cmdSearch.focus(), 20);
+    }
+    function closeCmd() { cmdModal.style.display = 'none'; }
+
+    document.getElementById('cmdOpenBtn').addEventListener('click', openCmd);
+    document.getElementById('cmdClose').addEventListener('click', closeCmd);
+    cmdModal.addEventListener('click', (e) => { if (e.target === cmdModal) closeCmd(); });
+    cmdSearch.addEventListener('input', (e) => renderCommands(e.target.value));
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openCmd(); }
+      if (e.key === 'Escape') { closeCmd(); modal.style.display = 'none'; }
     });
   </script>
 </body>

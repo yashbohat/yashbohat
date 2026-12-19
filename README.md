@@ -41,12 +41,17 @@
   </a>
 </p>
 
-<!-- Quick Action Bar -->
+<!-- Quick Action Bar (Bordered Dual-Theme Buttons) -->
 <p>
-  <a href="https://novasyndicate-studios.vercel.app/"><img src="https://img.shields.io/badge/NovaSyndicate_Studios-Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="NovaSyndicate Studios"/></a>
-  <a href="https://mentorind.com/"><img src="https://img.shields.io/badge/MentorIND-Live_EdTech-059669?style=for-the-badge&logo=rocket&logoColor=white" alt="MentorIND"/></a>
-  <a href="https://www.linkedin.com/in/yash-bohat321"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=yashbohat&label=VIEWS&color=1E293B&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://novasyndicate-studios.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-studio-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/btn-studio-light.svg"/><img height="44" src="assets/btn-studio-dark.svg" alt="NovaSyndicate Studios"/></picture></a>
+  &nbsp;
+  <a href="https://mentorind.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mentorind-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/btn-mentorind-light.svg"/><img height="44" src="assets/btn-mentorind-dark.svg" alt="MentorIND Live"/></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/yash-bohat321"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"/><img height="44" src="assets/btn-linkedin-dark.svg" alt="LinkedIn"/></picture></a>
+</p>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=yashbohat&label=PROFILE_VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 <sub>
@@ -58,6 +63,13 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/kpi-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/kpi-light.svg"/>
   <img src="assets/kpi-dark.svg" width="100%" alt="Key Developer Metrics"/>
+</picture>
+
+<!-- Now Shipping & Focus Radar -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg"/>
+  <img src="assets/now-dark.svg" width="100%" alt="Now Shipping and Focus Radar"/>
 </picture>
 
 </div>
@@ -198,7 +210,8 @@
       <p>Production EdTech platform uniting mentor discovery, admissions, course management, referral rewards, digital wallet ledgers, and automated MSG91 OTP authentication.</p>
       <p><code>Python</code> <code>Django</code> <code>DRF</code> <code>React</code> <code>Vite</code> <code>PostgreSQL</code> <code>MSG91</code></p>
       <p>
-        <a href="https://mentorind.com/"><img src="https://img.shields.io/badge/Live_Site-mentorind.com-059669?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MentorIND Live"/></a>
+        <a href="https://mentorind.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mentorind-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/btn-mentorind-light.svg"/><img height="38" src="assets/btn-mentorind-dark.svg" alt="MentorIND Live"/></picture></a>
+        &nbsp;
         <a href="https://github.com/ganeshadballe-edu/Mentorind-Platform"><img src="https://img.shields.io/badge/GitHub-Source-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="MentorIND Repo"/></a>
       </p>
     </td>
